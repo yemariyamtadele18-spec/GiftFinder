@@ -8,7 +8,7 @@ System Actors and Roles
 - Browses gift categories.
 - Views gift recommendations.
 
-2. Customer
+2.Customer
 
 - Selects occasion, recipient and budget.
 - Views recommended gifts.

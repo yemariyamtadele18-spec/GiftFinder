@@ -1,0 +1,548 @@
+
+/* ==============================
+   1. GENERAL PAGE DESIGN
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff7fb;
+    color: #49364f;
+    line-height: 1.6;
+}
+
+
+/* ==============================
+   2. HEADER AND NAVIGATION
+============================== */
+
+header {
+    background: linear-gradient(120deg, #ffffff, #fce4f1);
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    box-shadow: 0 3px 12px rgba(100, 50, 100, 0.1);
+}
+
+header h1 {
+    color: #984b91;
+    font-size: 28px;
+}
+
+nav {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: #593b60;
+    padding: 9px 15px;
+    border-radius: 20px;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #f5c9e2;
+    color: #793b76;
+    transform: translateY(-3px);
+}
+
+nav .main-button {
+    background-color: #a34e91;
+    color: white;
+}
+
+nav .main-button:hover {
+    background-color: #793b76;
+    color: white;
+}
+
+
+/* ==============================
+   3. SEARCH BAR
+============================== */
+
+.search-bar {
+    display: flex;
+    gap: 8px;
+}
+
+.search-bar input {
+    padding: 10px 15px;
+    border: 1px solid #e5c8df;
+    border-radius: 20px;
+    outline: none;
+}
+
+.search-bar button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 20px;
+    background-color: #a34e91;
+    color: white;
+    cursor: pointer;
+}
+
+
+/* ==============================
+   4. GENERAL SECTION DESIGN
+============================== */
+
+main {
+    padding: 30px 5%;
+}
+
+main section {
+    margin-bottom: 35px;
+}
+
+section h2 {
+    color: #914b89;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+section > p {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+
+/* ==============================
+   5. HOME PAGE HERO SECTION
+============================== */
+
+.hero {
+    background: linear-gradient(120deg, #f8d8eb, #e6dafa, #fff0c9);
+    padding: 60px 35px;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    overflow: hidden;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.welcome-text {
+    color: #a34e91;
+    font-weight: bold;
+}
+
+.hero h2 {
+    font-size: 38px;
+    text-align: left;
+    color: #793b76;
+    margin: 15px 0;
+}
+
+.hero-content p {
+    margin-bottom: 20px;
+}
+
+.hero-button,
+.call-to-action a {
+    display: inline-block;
+    background-color: #a34e91;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.hero-button:hover,
+.call-to-action a:hover {
+    background-color: #793b76;
+    transform: translateY(-3px);
+}
+
+
+/* ==============================
+   6. FLOATING GIFT IMAGES
+============================== */
+
+
+/* ==============================
+   6. FLOATING GIFT IMAGES
+============================== */
+
+.floating-gifts {
+    position: relative;
+    width: 320px;
+    height: 260px;
+}
+
+.floating-gifts img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 22px;
+    position: absolute;
+}
+
+.float-one {
+    top: 5px;
+    left: 5px;
+
+    animation-name: moveOne;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+
+.float-two {
+    bottom: 5px;
+    right: 5px;
+
+    animation-name: moveTwo;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+
+.floating-emoji {
+    position: absolute;
+    top: 5px;
+    right: 20px;
+    font-size: 40px;
+
+    animation-name: moveEmoji;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+}
+
+
+/* First gift animation */
+@keyframes moveOne {
+    0% {
+        left: 5px;
+        top: 5px;
+    }
+
+    50% {
+        left: 5px;
+        top: 20px;
+    }
+
+    100% {
+        left: 5px;
+        top: 5px;
+    }
+}
+
+
+/* Second gift animation */
+@keyframes moveTwo {
+    0% {
+        right: 5px;
+        bottom: 5px;
+    }
+
+    50% {
+        right: 5px;
+        bottom: 20px;
+    }
+
+    100% {
+        right: 5px;
+        bottom: 5px;
+    }
+}
+
+
+/* Emoji animation */
+@keyframes moveEmoji {
+    0% {
+        top: 5px;
+    }
+
+    50% {
+        top: 20px;
+    }
+
+    100% {
+        top: 5px;
+    }
+}
+
+/* ==============================
+   7. CATEGORIES AND GIFT CARDS
+============================== */
+
+.category-container,
+.gift-container,
+.vendor-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.category-card,
+.gift-card,
+.vendor-card {
+    background-color: white;
+    padding: 22px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 5px 18px rgba(150, 70, 140, 0.09);
+    transition: 0.3s ease;
+    flex: 1 1 220px;
+    max-width: 300px;
+}
+
+.category-card:hover,
+.gift-card:hover,
+.vendor-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 22px rgba(150, 70, 140, 0.15);
+}
+
+.category-card span {
+    font-size: 35px;
+}
+
+.category-card h3,
+.gift-card h3,
+.vendor-card h3 {
+    color: #914b89;
+    margin: 10px 0;
+}
+
+.gift-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+.gift-card img:hover {
+    transform: scale(1.04);
+}
+
+
+/* ==============================
+   8. INTRODUCTION SECTIONS
+============================== */
+
+.about-section,
+.gifts-intro,
+.vendors-intro,
+.contact-intro {
+    background: linear-gradient(120deg, #f8d8eb, #e6dafa, #fff0c9);
+    border-radius: 22px;
+    padding: 55px 30px;
+    text-align: center;
+}
+
+.about-section h2,
+.gifts-intro h2,
+.vendors-intro h2,
+.contact-intro h2 {
+    font-size: 32px;
+}
+
+
+/* ==============================
+   9. ABOUT PAGE
+============================== */
+
+.about-content {
+    background-color: white;
+    padding: 30px;
+    border-radius: 20px;
+    margin-bottom: 25px;
+}
+
+
+/* ==============================
+   10. GIFTS PAGE
+============================== */
+
+.gift-search {
+    background-color: white;
+    padding: 30px;
+    border-radius: 20px;
+}
+
+.search-options {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.search-options select {
+    padding: 12px;
+    border: 1px solid #e5c8df;
+    border-radius: 10px;
+}
+
+.search-button {
+    background-color: #a34e91;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.search-button:hover {
+    background-color: #793b76;
+}
+
+
+/* ==============================
+   11. VENDORS PAGE
+============================== */
+
+.vendor-card {
+    border: 1px solid #f4d7e9;
+}
+
+.delivery-section {
+    background: linear-gradient(120deg, #f7d5eb, #e9dcfa);
+    padding: 35px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+
+/* ==============================
+   12. CONTACT PAGE
+============================== */
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.contact-info,
+.contact-form {
+    background-color: white;
+    padding: 30px;
+    border: 1px solid #f4d7e9;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(150, 70, 140, 0.09);
+    flex: 1 1 280px;
+}
+
+.contact-info p {
+    margin: 12px 0;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px;
+    border: 1px solid #e5c8df;
+    border-radius: 10px;
+    font-family: Arial, sans-serif;
+}
+
+.contact-form button {
+    background-color: #a34e91;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background-color: #793b76;
+}
+
+
+/* ==============================
+   13. CALL TO ACTION AND FOOTER
+============================== */
+
+.call-to-action {
+    background: linear-gradient(120deg, #f8d8eb, #e6dafa);
+    padding: 40px 20px;
+    border-radius: 22px;
+    text-align: center;
+}
+
+.call-to-action p {
+    margin-bottom: 20px;
+}
+
+footer {
+    background: linear-gradient(120deg, #793b76, #a34e91);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 20px 20px 0 0;
+}
+
+
+/* ==============================
+   14. MOBILE RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .search-bar {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h2 {
+        text-align: center;
+        font-size: 30px;
+    }
+
+    .floating-gifts {
+        width: 280px;
+    }
+
+    .search-options {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .search-options select {
+        width: 100%;
+    }
+
+}
+
+
+

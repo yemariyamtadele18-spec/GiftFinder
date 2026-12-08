@@ -1,7 +1,7 @@
 
-/* ==============================
+/*
    1. GENERAL PAGE DESIGN
-============================== */
+ */
 
 * {
     margin: 0;
@@ -17,9 +17,9 @@ body {
 }
 
 
-/* ==============================
+/* 
    2. HEADER AND NAVIGATION
-============================== */
+ */
 
 header {
     background: linear-gradient(120deg, #ffffff, #fce4f1);
@@ -68,9 +68,9 @@ nav .main-button:hover {
 }
 
 
-/* ==============================
+/* 
    3. SEARCH BAR
-============================== */
+ */
 
 .search-bar {
     display: flex;
@@ -94,9 +94,9 @@ nav .main-button:hover {
 }
 
 
-/* ==============================
+/* 
    4. GENERAL SECTION DESIGN
-============================== */
+ */
 
 main {
     padding: 30px 5%;
@@ -118,9 +118,9 @@ section > p {
 }
 
 
-/* ==============================
+/* 
    5. HOME PAGE HERO SECTION
-============================== */
+ */
 
 .hero {
     background: linear-gradient(120deg, #f8d8eb, #e6dafa, #fff0c9);
@@ -171,14 +171,14 @@ section > p {
 }
 
 
-/* ==============================
+/* 
    6. FLOATING GIFT IMAGES
-============================== */
+ */
 
 
-/* ==============================
+/*
    6. FLOATING GIFT IMAGES
-============================== */
+ */
 
 .floating-gifts {
     position: relative;
@@ -277,9 +277,9 @@ section > p {
     }
 }
 
-/* ==============================
+/*
    7. CATEGORIES AND GIFT CARDS
-============================== */
+*/
 
 .category-container,
 .gift-container,
@@ -334,9 +334,9 @@ section > p {
 }
 
 
-/* ==============================
+/*
    8. INTRODUCTION SECTIONS
-============================== */
+ */
 
 .about-section,
 .gifts-intro,
@@ -356,9 +356,9 @@ section > p {
 }
 
 
-/* ==============================
+/*
    9. ABOUT PAGE
-============================== */
+*/
 
 .about-content {
     background-color: white;
@@ -368,9 +368,9 @@ section > p {
 }
 
 
-/* ==============================
+/* 
    10. GIFTS PAGE
-============================== */
+ */
 
 .gift-search {
     background-color: white;
@@ -406,9 +406,9 @@ section > p {
 }
 
 
-/* ==============================
+/*
    11. VENDORS PAGE
-============================== */
+ */
 
 .vendor-card {
     border: 1px solid #f4d7e9;
@@ -476,9 +476,9 @@ section > p {
 }
 
 
-/* ==============================
+/* 
    13. CALL TO ACTION AND FOOTER
-============================== */
+*/
 
 .call-to-action {
     background: linear-gradient(120deg, #f8d8eb, #e6dafa);
@@ -500,9 +500,9 @@ footer {
 }
 
 
-/* ==============================
+/* 
    14. MOBILE RESPONSIVE DESIGN
-============================== */
+*/
 
 @media (max-width: 768px) {
 

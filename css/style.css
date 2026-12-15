@@ -1,7 +1,7 @@
 
-/*
+/* ==============================
    1. GENERAL PAGE DESIGN
- */
+============================== */
 
 * {
     margin: 0;
@@ -17,9 +17,9 @@ body {
 }
 
 
-/* 
+/* ==============================
    2. HEADER AND NAVIGATION
- */
+============================== */
 
 header {
     background: linear-gradient(120deg, #ffffff, #fce4f1);
@@ -68,9 +68,9 @@ nav .main-button:hover {
 }
 
 
-/* 
+/* ==============================
    3. SEARCH BAR
- */
+============================== */
 
 .search-bar {
     display: flex;
@@ -94,9 +94,9 @@ nav .main-button:hover {
 }
 
 
-/* 
+/* ==============================
    4. GENERAL SECTION DESIGN
- */
+============================== */
 
 main {
     padding: 30px 5%;
@@ -118,9 +118,9 @@ section > p {
 }
 
 
-/* 
+/* ==============================
    5. HOME PAGE HERO SECTION
- */
+============================== */
 
 .hero {
     background: linear-gradient(120deg, #f8d8eb, #e6dafa, #fff0c9);
@@ -171,14 +171,14 @@ section > p {
 }
 
 
-/* 
+/* ==============================
    6. FLOATING GIFT IMAGES
- */
+============================== */
 
 
-/*
+/* ==============================
    6. FLOATING GIFT IMAGES
- */
+============================== */
 
 .floating-gifts {
     position: relative;
@@ -277,9 +277,9 @@ section > p {
     }
 }
 
-/*
+/* ==============================
    7. CATEGORIES AND GIFT CARDS
-*/
+============================== */
 
 .category-container,
 .gift-container,
@@ -334,9 +334,9 @@ section > p {
 }
 
 
-/*
+/* ==============================
    8. INTRODUCTION SECTIONS
- */
+============================== */
 
 .about-section,
 .gifts-intro,
@@ -356,9 +356,9 @@ section > p {
 }
 
 
-/*
+/* ==============================
    9. ABOUT PAGE
-*/
+============================== */
 
 .about-content {
     background-color: white;
@@ -368,9 +368,9 @@ section > p {
 }
 
 
-/* 
+/* ==============================
    10. GIFTS PAGE
- */
+============================== */
 
 .gift-search {
     background-color: white;
@@ -406,9 +406,9 @@ section > p {
 }
 
 
-/*
+/* ==============================
    11. VENDORS PAGE
- */
+============================== */
 
 .vendor-card {
     border: 1px solid #f4d7e9;
@@ -476,9 +476,9 @@ section > p {
 }
 
 
-/* 
+/* ==============================
    13. CALL TO ACTION AND FOOTER
-*/
+============================== */
 
 .call-to-action {
     background: linear-gradient(120deg, #f8d8eb, #e6dafa);
@@ -500,9 +500,9 @@ footer {
 }
 
 
-/* 
+/* ==============================
    14. MOBILE RESPONSIVE DESIGN
-*/
+============================== */
 
 @media (max-width: 768px) {
 
@@ -545,4 +545,165 @@ footer {
 }
 
 
+/* ==============================
+   15. ACTOR PAGES AND DASHBOARDS
+============================== */
 
+.page-intro {
+    background: linear-gradient(120deg, #f8d8eb, #e6dafa, #fff0c9);
+    padding: 45px 25px;
+    border-radius: 22px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.page-intro h2 {
+    font-size: 32px;
+}
+
+.role-grid,
+.dashboard-grid,
+.info-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.role-card,
+.mini-panel,
+.dashboard-panel,
+.note-section {
+    background-color: white;
+    border: 1px solid #f4d7e9;
+    border-radius: 18px;
+    padding: 25px;
+    box-shadow: 0 5px 18px rgba(150, 70, 140, 0.08);
+}
+
+.role-card {
+    flex: 1 1 230px;
+    max-width: 340px;
+    text-align: center;
+}
+
+.role-card span {
+    font-size: 38px;
+}
+
+.role-card h3,
+.mini-panel h3 {
+    color: #914b89;
+    margin: 10px 0;
+}
+
+.role-link,
+.mini-panel a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 17px;
+    background-color: #a34e91;
+    color: white;
+    border-radius: 20px;
+    text-decoration: none;
+}
+
+.role-link:hover,
+.mini-panel a:hover {
+    background-color: #793b76;
+}
+
+.dashboard-panel,
+.note-section {
+    margin-bottom: 25px;
+}
+
+.dashboard-panel h2,
+.note-section h2 {
+    text-align: left;
+}
+
+.mini-panel {
+    flex: 1 1 200px;
+    text-align: center;
+}
+
+.demo-form {
+    max-width: 650px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.demo-form input,
+.demo-form select,
+.demo-form textarea {
+    padding: 12px;
+    border: 1px solid #e5c8df;
+    border-radius: 10px;
+    font-family: Arial, sans-serif;
+}
+
+.demo-form button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 20px;
+    background-color: #a34e91;
+    color: white;
+    cursor: pointer;
+}
+
+.demo-form button:hover {
+    background-color: #793b76;
+}
+
+.demo-note {
+    margin-top: 15px;
+    text-align: center;
+    color: #765d78;
+    font-size: 14px;
+}
+
+.info-grid p {
+    flex: 1 1 220px;
+    background: #fff7fb;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th, td {
+    padding: 13px;
+    border: 1px solid #f0d7e9;
+    text-align: left;
+}
+
+th {
+    background-color: #fce4f1;
+    color: #593b60;
+}
+
+.note-section ul {
+    padding-left: 25px;
+    margin: 10px 0;
+}
+
+@media (max-width: 768px) {
+    .page-intro h2 {
+        font-size: 26px;
+    }
+
+    .dashboard-panel {
+        padding: 18px;
+    }
+}

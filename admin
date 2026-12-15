@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin - GiftFinder</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>GiftFinder 🎁</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="gifts.html">Explore Gifts</a>
+            <a href="vendors.html">Vendors</a>
+            <a href="portals.html" class="main-button">Actor Pages</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="search-bar">
+            <input type="text" placeholder="Search for gifts...">
+            <button type="button">Search</button>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="page-intro">
+            <h2>Admin Dashboard 🛡️</h2>
+            <p>Manage the information displayed on the GiftFinder website.</p>
+        </section>
+
+        <section class="dashboard-panel">
+
+            <h2>Admin Activities</h2>
+
+            <div class="dashboard-grid">
+
+                <article class="mini-panel">
+                    <h3>🎁 Gift Listings</h3>
+                    <p>View gift names, categories, and prices.</p>
+                    <a href="gifts.html">View Gift Listings</a>
+                </article>
+
+                <article class="mini-panel">
+                    <h3>🏪 Vendors</h3>
+                    <p>Review vendor names, specialties, and contact information.</p>
+                    <a href="vendors.html">View Vendors</a>
+                </article>
+
+                <article class="mini-panel">
+                    <h3>🚚 Delivery Information</h3>
+                    <p>Review delivery requests and delivery status information.</p>
+                    <a href="delivery.html">View Delivery Page</a>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="dashboard-panel">
+
+            <h2>Example: Add a Gift Listing</h2>
+
+            <form class="demo-form">
+
+                <label for="admin-gift">Gift name</label>
+                <input id="admin-gift" type="text"
+                       placeholder="Enter gift name">
+
+                <label for="admin-category">Category</label>
+
+                <select id="admin-category">
+                    <option>Birthday</option>
+                    <option>Graduation</option>
+                    <option>Anniversary</option>
+                    <option>Wedding</option>
+                </select>
+
+                <label for="admin-price">Price</label>
+                <input id="admin-price" type="number"
+                       placeholder="Enter price">
+
+                <button type="button">Add Gift (Demo)</button>
+
+            </form>
+
+            <p class="demo-note">
+                Demonstration only: changes are not saved.
+                A backend and database are needed for real management.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 GiftFinder. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

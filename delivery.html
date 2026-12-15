@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delivery - GiftFinder</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>GiftFinder 🎁</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="gifts.html">Explore Gifts</a>
+            <a href="vendors.html">Vendors</a>
+            <a href="portals.html" class="main-button">Actor Pages</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <div class="search-bar">
+            <input type="text" placeholder="Search for gifts...">
+            <button type="button">Search</button>
+        </div>
+    </header>
+    <main>
+        <section class="page-intro"><h2>Delivery Dashboard 🚚</h2><p>View delivery requests from customers and provide delivery status information.</p></section>
+        <section class="dashboard-panel"><h2>Delivery Requests (Sample)</h2><div class="table-wrap"><table><tr><th>Request</th><th>Gift</th><th>Destination</th><th>Status</th></tr><tr><td>DF001</td><td>Gift Basket</td><td>Addis Ababa</td><td>Pending</td></tr><tr><td>DF002</td><td>Graduation Frame</td><td>Addis Ababa</td><td>Collected</td></tr></table></div></section>
+        <section class="dashboard-panel"><h2>Update Delivery Status (Example)</h2><form class="demo-form">
+        <label for="delivery-id">Request ID</label><select id="delivery-id"><option>DF001</option><option>DF002</option></select>
+        <label for="delivery-status">Delivery status</label><select id="delivery-status"><option>Pending</option><option>Collected from vendor</option><option>On the way</option><option>Delivered</option></select>
+        <button type="button">Update Status (Demo)</button>
+        </form><p class="demo-note">Demonstration only: the status selection is not saved or sent to a customer.</p></section>
+        <section class="note-section"><h2>Delivery Responsibilities</h2><ul><li>Receive delivery requests.</li><li>Collect gifts from vendors.</li><li>Deliver gifts to customers.</li><li>Provide delivery status information.</li></ul><p>GiftFinder is not limited to one delivery company. Different delivery partners may provide this service.</p></section>
+    </main>
+    <footer><p>&copy; 2026 GiftFinder. All rights reserved.</p></footer>
+</body>
+</html>

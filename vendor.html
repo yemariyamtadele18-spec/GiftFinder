@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vendor - GiftFinder</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>GiftFinder 🎁</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="gifts.html">Explore Gifts</a>
+            <a href="vendors.html">Vendors</a>
+            <a href="portals.html" class="main-button">Actor Pages</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <div class="search-bar">
+            <input type="text" placeholder="Search for gifts...">
+            <button type="button">Search</button>
+        </div>
+    </header>
+    <main>
+        <section class="page-intro"><h2>Vendor Dashboard 🏪</h2><p>Manage the gift information that customers can view on GiftFinder.</p></section>
+        <section class="dashboard-panel"><h2>My Shop Information</h2><div class="info-grid"><p><strong>Shop name:</strong> Gift Shop One (sample)</p><p><strong>Location:</strong> Addis Ababa</p><p><strong>Specialty:</strong> Personalized gifts</p><p><strong>Contact:</strong> 09XX XXX XXX</p></div></section>
+        <section class="dashboard-panel"><h2>My Gift Products</h2><div class="table-wrap"><table><tr><th>Gift</th><th>Category</th><th>Price</th><th>Availability</th></tr><tr><td>Personalized Mug</td><td>Birthday</td><td>Sample price</td><td>Available</td></tr><tr><td>Gift Basket</td><td>Anniversary</td><td>Sample price</td><td>Available</td></tr></table></div></section>
+        <section class="dashboard-panel"><h2>Update Gift Information (Example)</h2><form class="demo-form">
+        <label for="vendor-gift">Gift name</label><input id="vendor-gift" type="text" placeholder="Enter gift name">
+        <label for="vendor-price">Price</label><input id="vendor-price" type="number" placeholder="Enter price">
+        <label for="vendor-stock">Availability</label><select id="vendor-stock"><option>Available</option><option>Not available</option></select>
+        <button type="button">Update Product (Demo)</button>
+        </form><p class="demo-note">Demonstration only: vendor updates are not saved without backend functionality.</p></section>
+    </main>
+    <footer><p>&copy; 2026 GiftFinder. All rights reserved.</p></footer>
+</body>
+</html>

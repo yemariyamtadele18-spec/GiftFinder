@@ -1,11 +1,12 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>GiftFinder - Find the Perfect Gift</title>
+    <title>Find Gifts - GiftFinder</title>
 
     <link rel="stylesheet" href="css/style.css">
 </head>
@@ -14,6 +15,7 @@
 
     <!-- Header and Navigation -->
     <header>
+
         <h1>GiftFinder 🎁</h1>
 
         <nav>
@@ -30,78 +32,77 @@
             <input type="text" placeholder="Search for gifts...">
             <button type="button">Search</button>
         </div>
+
     </header>
+
 
     <main>
 
-        <!-- Hero Section -->
-        <section class="hero">
-            <div class="hero-content">
-                <p class="welcome-text">
-                    A little happiness goes a long way!
-                </p>
+        <!-- Gifts Introduction -->
+        <section class="gifts-intro">
 
-                <h2>Find the Perfect Gift for Every Moment</h2>
+            <h2>Find Your Perfect Gift 🎁</h2>
 
-                <p>
-                    Discover thoughtful gifts for every occasion,
-                    budget, and special person in your life.
-                </p>
+            <p>
+                Explore different gift ideas for every occasion,
+                person, and budget.
+            </p>
 
-                <a href="gifts.html" class="hero-button">
-                    Explore Gifts →
-                </a>
-            </div>
-
-            <!-- Decorative Moving Images -->
-            <div class="floating-gifts">
-                <img src="image/box.jpg" alt="Gift mug" class="float-one">
-                <img src="image/cup.jpg" alt="Gift basket" class="float-two">
-                <span class="floating-emoji">🎁</span>
-                <span class="floating-star">✨</span>
-            </div>
         </section>
 
-        <!-- Categories Section -->
-        <section class="categories">
-            <h2>Browse by Occasion</h2>
 
-            <p>Find something special for every celebration.</p>
+        <!-- Gift Search Options -->
+        <section class="gift-search">
 
-            <div class="category-container">
+            <h2>What Are You Looking For?</h2>
 
-                <div class="category-card">
-                    <span>🎂</span>
-                    <h3>Birthday</h3>
-                    <p>Find gifts for birthdays.</p>
-                </div>
+            <div class="search-options">
 
-                <div class="category-card">
-                    <span>🎓</span>
-                    <h3>Graduation</h3>
-                    <p>Celebrate achievements with special gifts.</p>
-                </div>
+                <label for="occasion">Choose an Occasion:</label>
 
-                <div class="category-card">
-                    <span>❤️</span>
-                    <h3>Anniversary</h3>
-                    <p>Make special moments memorable.</p>
-                </div>
+                <select id="occasion">
+                    <option value="">All Occasions</option>
+                    <option value="birthday">Birthday</option>
+                    <option value="graduation">Graduation</option>
+                    <option value="anniversary">Anniversary</option>
+                    <option value="wedding">Wedding</option>
+                </select>
 
-                <div class="category-card">
-                    <span>💍</span>
-                    <h3>Wedding</h3>
-                    <p>Find thoughtful wedding gifts.</p>
-                </div>
+
+                <label for="budget">Choose Your Budget:</label>
+
+                <select id="budget">
+                    <option value="">Any Budget</option>
+                    <option value="low">Low Budget</option>
+                    <option value="medium">Medium Budget</option>
+                    <option value="high">High Budget</option>
+                </select>
+
+
+                <label for="recipient">Who Is The Gift For?</label>
+
+                <select id="recipient">
+                    <option value="">Anyone</option>
+                    <option value="friend">Friend</option>
+                    <option value="family">Family</option>
+                    <option value="mother">Mother</option>
+                    <option value="father">Father</option>
+                    <option value="partner">Partner</option>
+                </select>
+
+                <button type="button" class="search-button">
+                    Find Gifts
+                </button>
 
             </div>
+
         </section>
 
-        <!-- Featured Gifts -->
-        <section class="featured">
-            <h2>Featured Gifts</h2>
 
-            <p>Some lovely ideas to inspire your next gift.</p>
+        <!-- Gift Collection -->
+        <section class="gift-list">
+
+            <h2>Explore Gift Ideas 💝</h2>
 
             <div class="gift-container">
 
@@ -109,74 +110,43 @@
                     <img src="image/mug.jpg" alt="Personalized Mug">
                     <h3>Personalized Mug</h3>
                     <p>A special mug with a personal touch.</p>
-                    <p>Category: Birthday</p>
+                    <p>Occasion: Birthday</p>
                 </div>
+
 
                 <div class="gift-card">
                     <img src="image/basket.jpg" alt="Gift Basket">
                     <h3>Gift Basket</h3>
                     <p>A collection of thoughtful surprises.</p>
-                    <p>Category: Anniversary</p>
+                    <p>Occasion: Anniversary</p>
                 </div>
+
 
                 <div class="gift-card">
-                    <img src="image/graduation.jpg" alt="Graduation Gift">
+                    <img src="image/graduation.jpg" alt="Graduation Frame">
                     <h3>Graduation Frame</h3>
-                    <p>A beautiful way to remember an achievement.</p>
-                    <p>Category: Graduation</p>
+                    <p>A beautiful memory of an achievement.</p>
+                    <p>Occasion: Graduation</p>
                 </div>
 
             </div>
+
         </section>
 
-        <!-- Different Actor Pages -->
-        <section class="note-section">
-            <h2>Explore GiftFinder Pages</h2>
-            <p>Choose a page based on your role in GiftFinder.</p>
-
-            <div class="role-grid">
-
-                <article class="role-card">
-                    <span>🛍️</span>
-                    <h3>Customer</h3>
-                    <p>Choose gifts and prepare a purchase request.</p>
-                    <a class="role-link" href="customer.html">Customer Page</a>
-                </article>
-
-                <article class="role-card">
-                    <span>🛡️</span>
-                    <h3>Admin</h3>
-                    <p>View website management activities.</p>
-                    <a class="role-link" href="admin.html">Admin Page</a>
-                </article>
-
-                <article class="role-card">
-                    <span>🏪</span>
-                    <h3>Vendor</h3>
-                    <p>View and update gift product information.</p>
-                    <a class="role-link" href="vendor.html">Vendor Page</a>
-                </article>
-
-                <article class="role-card">
-                    <span>🚚</span>
-                    <h3>Delivery</h3>
-                    <p>View delivery requests and status.</p>
-                    <a class="role-link" href="delivery.html">Delivery Page</a>
-                </article>
-
-            </div>
-        </section>
 
         <!-- Call to Action -->
         <section class="call-to-action">
-            <h2>Ready to Find Your Perfect Gift?</h2>
 
-            <p>Let GiftFinder help you make someone's day special!</p>
+            <h2>Still Looking for Ideas?</h2>
 
-            <a href="gifts.html">Find a Gift</a>
+            <p>Contact us and let us help you find a special gift.</p>
+
+            <a href="contact.html">Contact Us</a>
+
         </section>
 
     </main>
+
 
     <!-- Footer -->
     <footer>

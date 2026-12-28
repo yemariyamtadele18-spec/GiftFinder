@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - GiftFinder</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>GiftFinder 🎁</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="gifts.html">Explore Gifts</a>
+            <a href="vendors.html">Vendors</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Admin Dashboard</h2>
+            <p>Welcome to the GiftFinder administration page.</p>
+        </section>
+
+        <section>
+            <h2>1. Manage Website Information</h2>
+
+            <form id="websiteInfoForm">
+
+                <label for="websiteName">Website Name:</label>
+                <input type="text" id="websiteName" required>
+
+                <label for="aboutContent">About Website:</label>
+                <textarea id="aboutContent" required></textarea>
+
+                <label for="adminContactEmail">Contact Email:</label>
+                <input type="email" id="adminContactEmail">
+
+                <label for="adminContactPhone">Contact Phone:</label>
+                <input type="text" id="adminContactPhone">
+
+                <label for="adminContactAddress">Contact Address:</label>
+                <input type="text" id="adminContactAddress">
+
+                <button type="submit">Save Website Information</button>
+
+                <p id="websiteInfoMessage"></p>
+
+            </form>
+        </section>
+
+        <section>
+            <h2>2. Manage Vendors</h2>
+
+            <form id="vendorForm">
+
+                <input type="hidden" id="editingVendorIndex">
+                <input type="hidden" id="oldVendorName">
+
+                <label for="vendorName">Vendor Name:</label>
+                <input type="text" id="vendorName" required>
+
+                <label for="vendorDescription">Description:</label>
+                <textarea id="vendorDescription"></textarea>
+
+                <label for="vendorLocation">Location:</label>
+                <input type="text" id="vendorLocation">
+
+                <label for="vendorPhone">Phone:</label>
+                <input type="text" id="vendorPhone">
+
+                <label for="vendorEmail">Email:</label>
+                <input type="email" id="vendorEmail">
+
+                <button type="submit">Save Vendor</button>
+
+                <p id="vendorMessage"></p>
+
+            </form>
+
+            <h3>Available Vendors</h3>
+            <div id="adminVendorList"></div>
+
+        </section>
+
+        <section>
+            <h2>Manage Gift Listings</h2>
+
+            <form id="adminGiftForm">
+
+                <input type="hidden" id="editingGiftIndex">
+
+                <label for="adminGiftName">Gift Name:</label>
+                <input type="text" id="adminGiftName" required>
+
+                <label for="adminGiftDescription">Description:</label>
+                <textarea id="adminGiftDescription" required></textarea>
+
+                <label for="adminGiftImage">Image Path:</label>
+                <input type="text" id="adminGiftImage" placeholder="image/gift.jpg" required>
+
+                <label for="adminGiftPrice">Price (ETB):</label>
+                <input type="number" id="adminGiftPrice" min="0" required>
+
+                <label for="adminGiftBudget">Budget:</label>
+                <select id="adminGiftBudget" required>
+                    <option value="">Choose Budget</option>
+                    <option>Below 500 ETB</option>
+                    <option>500 - 1000 ETB</option>
+                    <option>1000 - 2000 ETB</option>
+                    <option>Above 2000 ETB</option>
+                </select>
+
+                <label for="adminGiftVendor">Vendor:</label>
+                <select id="adminGiftVendor" required>
+                    <option value="">Choose Vendor</option>
+                </select>
+
+                <label for="adminGiftOccasions">Occasions:</label>
+                <input type="text" id="adminGiftOccasions" placeholder="Birthday, Graduation" required>
+
+                <label for="adminGiftRecipients">Recipients:</label>
+                <input type="text" id="adminGiftRecipients" placeholder="Friend, Mother, Father" required>
+
+                <button type="submit">Save Gift</button>
+
+                <p id="adminGiftMessage"></p>
+
+            </form>
+
+            <h3>Available Gift Listings</h3>
+            <div id="adminGiftList"></div>
+
+        </section>
+
+        <section>
+            <h2>3. Manage Delivery Partner Information</h2>
+
+            <form id="deliveryPartnerForm">
+
+                <input type="hidden" id="editingPartnerIndex">
+
+                <label for="deliveryPartnerName">Delivery Partner Name:</label>
+                <input type="text" id="deliveryPartnerName" required>
+
+                <label for="deliveryPartnerPhone">Phone:</label>
+                <input type="text" id="deliveryPartnerPhone">
+
+                <label for="deliveryPartnerEmail">Email:</label>
+                <input type="email" id="deliveryPartnerEmail">
+
+                <label for="deliveryPartnerArea">Service Area:</label>
+                <input type="text" id="deliveryPartnerArea">
+
+                <button type="submit">Save Delivery Partner</button>
+
+                <p id="deliveryPartnerMessage"></p>
+
+            </form>
+
+            <h3>Available Delivery Partners</h3>
+            <div id="adminDeliveryPartnerList"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>GiftFinder 🎁 | Admin Dashboard</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

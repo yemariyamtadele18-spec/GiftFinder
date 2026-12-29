@@ -28,12 +28,12 @@
 
         <!-- Search Bar -->
         <div class="search-bar">
-            <input type="text" placeholder="Search for gifts...">
-            <button type="button">Search</button>
+            <input type="text" id="contactSearchInput"
+                placeholder="Search for gifts...">
+            <button type="button" onclick="searchFromContact()">Search</button>
         </div>
 
     </header>
-
 
     <main>
 
@@ -48,7 +48,6 @@
             </p>
 
         </section>
-
 
         <!-- Contact Information -->
         <section class="contact-container">
@@ -65,38 +64,35 @@
 
             </div>
 
-
             <!-- Contact Form -->
             <div class="contact-form">
 
                 <h2>Send Us a Message</h2>
 
-                <form>
+                <form id="contactForm">
 
                     <label for="name">Your Name:</label>
                     <input type="text" id="name"
                         placeholder="Enter your name" required>
 
-
                     <label for="email">Your Email:</label>
                     <input type="email" id="email"
                         placeholder="Enter your email" required>
-
 
                     <label for="message">Your Message:</label>
                     <textarea id="message" rows="5"
                         placeholder="Write your message here..."
                         required></textarea>
 
-
                     <button type="submit">Send Message</button>
 
                 </form>
 
+                <p id="formMessage"></p>
+
             </div>
 
         </section>
-
 
         <!-- Extra Message -->
         <section class="call-to-action">
@@ -114,11 +110,12 @@
 
     </main>
 
-
     <!-- Footer -->
     <footer>
         <p>&copy; 2026 GiftFinder. All rights reserved.</p>
     </footer>
+
+    <script src="js/script.js"></script>
 
 </body>
 </html>

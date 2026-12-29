@@ -1,186 +1,120 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>GiftFinder - Find the Perfect Gift</title>
-
+    <title>Find Gifts - GiftFinder</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
 
     <header>
         <h1>GiftFinder 🎁</h1>
-
         <nav>
             <a href="index.html">Home</a>
             <a href="about.html">About</a>
             <a href="gifts.html" class="main-button">Explore Gifts</a>
             <a href="vendors.html">Vendors</a>
             <a href="contact.html">Contact</a>
-            <a href="admin-login.html">Admin</a>
         </nav>
-
-        <!-- Home Search Bar -->
-        <div class="search-bar">
-            <input type="text" id="homeSearchInput"
-                   placeholder="Search for gifts...">
-
-            <button type="button" onclick="searchFromHome()">
-                Search
-            </button>
-        </div>
     </header>
 
     <main>
-
-        <!-- Hero Section -->
-        <section class="hero">
-
-            <div class="hero-content">
-
-                <p class="welcome-text">
-                    A little happiness goes a long way!
-                </p>
-
-                <h2>Find the Perfect Gift for Every Moment</h2>
-
-                <p>
-                    Discover thoughtful gifts for every occasion,
-                    budget, and special person in your life.
-                </p>
-
-                <a href="gifts.html" class="hero-button">
-                    Explore Gifts →
-                </a>
-
-            </div>
-
-            <!-- Decorative Moving Images -->
-            <div class="floating-gifts">
-
-                <img src="image/box.jpg"
-                     alt="Gift box" class="float-one">
-
-                <img src="image/cup.jpg"
-                     alt="Gift cup" class="float-two">
-
-                <span class="floating-emoji">🎁</span>
-                <span class="floating-star">✨</span>
-
-            </div>
-
+        <section class="page-heading">
+            <h2>Find the Perfect Gift</h2>
+            <p>Choose an occasion, budget, and recipient to discover suitable gifts.</p>
         </section>
 
+        <section class="filter-section">
+            <input type="text" id="searchInput" placeholder="Search for gifts...">
 
-        <!-- Categories Section -->
-        <section class="categories">
+            <select id="occasion" onchange="filterGifts()">
+                <option value="">All Occasions</option>
+                <option value="birthday">Birthday</option>
+                <option value="graduation">Graduation</option>
+                <option value="anniversary">Anniversary</option>
+                <option value="wedding">Wedding</option>
+            </select>
 
-            <h2>Browse by Occasion</h2>
+            <select id="budget" onchange="filterGifts()">
+                <option value="">All Budgets</option>
+                <option value="low">Low Budget</option>
+                <option value="medium">Medium Budget</option>
+                <option value="high">High Budget</option>
+            </select>
 
-            <p>Find something special for every celebration.</p>
+            <select id="recipient" onchange="filterGifts()">
+                <option value="">All Recipients</option>
+                <option value="friend">Friend</option>
+                <option value="family">Family</option>
+                <option value="mother">Mother</option>
+                <option value="father">Father</option>
+                <option value="partner">Partner</option>
+            </select>
 
-            <div class="category-container">
-
-                <div class="category-card"
-                     onclick="searchOccasion('birthday')">
-
-                    <span>🎂</span>
-                    <h3>Birthday</h3>
-                    <p>Find gifts for birthdays.</p>
-
-                </div>
-
-                <div class="category-card"
-                     onclick="searchOccasion('graduation')">
-
-                    <span>🎓</span>
-                    <h3>Graduation</h3>
-                    <p>Celebrate achievements with special gifts.</p>
-
-                </div>
-
-                <div class="category-card"
-                     onclick="searchOccasion('anniversary')">
-
-                    <span>❤️</span>
-                    <h3>Anniversary</h3>
-                    <p>Make special moments memorable.</p>
-
-                </div>
-
-                <div class="category-card"
-                     onclick="searchOccasion('wedding')">
-
-                    <span>💍</span>
-                    <h3>Wedding</h3>
-                    <p>Find thoughtful wedding gifts.</p>
-
-                </div>
-
-            </div>
-
+            <button type="button" onclick="filterGifts()">Find Gifts</button>
+            <button type="button" onclick="resetFilters()">Clear Filters</button>
         </section>
 
-
-        <!-- Featured Gifts -->
-        <section class="featured">
-
-            <h2>Featured Gifts</h2>
-
-            <p>Some lovely ideas to inspire your next gift.</p>
-
-            <div class="gift-container">
-
-                <div class="gift-card">
-                    <img src="image/mug.jpg" alt="Personalized Mug">
-                    <h3>Personalized Mug</h3>
-                    <p>A special mug with a personal touch.</p>
-                    <p>Category: Birthday</p>
-                </div>
-
-                <div class="gift-card">
-                    <img src="image/basket.jpg" alt="Gift Basket">
-                    <h3>Gift Basket</h3>
-                    <p>A collection of thoughtful surprises.</p>
-                    <p>Category: Anniversary</p>
-                </div>
-
-                <div class="gift-card">
-                    <img src="image/graduation.jpg" alt="Graduation Gift">
-                    <h3>Graduation Frame</h3>
-                    <p>A beautiful way to remember an achievement.</p>
-                    <p>Category: Graduation</p>
-                </div>
-
-            </div>
-
+        <section class="gift-results">
+            <h2>Gift Recommendations</h2>
+            <p id="resultCount"></p>
+            <p id="noResults" style="display: none;">No gifts found. Try changing your filters.</p>
+            <div id="giftContainer" class="gift-container"></div>
         </section>
 
+        <section id="orderSection" style="display: none;">
+            <h2>Place Your Order</h2>
 
-        <!-- Call to Action -->
-        <section class="call-to-action">
+            <div id="selectedGiftDetails"></div>
 
-            <h2>Ready to Find Your Perfect Gift?</h2>
+            <form id="orderForm">
+                <label for="orderName">Customer Name</label>
+                <input type="text" id="orderName" required>
 
-            <p>Let GiftFinder help you make someone's day special!</p>
+                <label for="orderPhone">Phone Number</label>
+                <input type="tel" id="orderPhone" required>
 
-            <a href="gifts.html">Find a Gift</a>
+                <label for="orderQuantity">Quantity</label>
+                <input type="number" id="orderQuantity" min="1" value="1" required>
 
+                <label for="orderAddress">Delivery Address</label>
+                <textarea id="orderAddress" required></textarea>
+
+                <label for="deliveryOption">Delivery Option</label>
+                <select id="deliveryOption" required>
+                    <option value="Home Delivery">Home Delivery</option>
+                    <option value="Pickup">Pickup</option>
+                </select>
+
+                <label for="deliveryPartner">Delivery Partner</label>
+                <select id="deliveryPartner">
+                    <option value="">Select Delivery Partner</option>
+                    <option value="Partner One">Partner One</option>
+                    <option value="Partner Two">Partner Two</option>
+                </select>
+
+                <button type="submit">Confirm Order</button>
+            </form>
+
+            <div id="orderConfirmation"></div>
         </section>
 
+        <section class="tracking-section">
+            <h2>Track Your Delivery</h2>
+            <p>Enter your Order ID to check your delivery status.</p>
+
+            <input type="text" id="trackingOrderId" placeholder="Enter Order ID">
+            <button type="button" onclick="trackDelivery()">Track Order</button>
+
+            <div id="trackingResult"></div>
+        </section>
     </main>
 
-
     <footer>
-        <p>&copy; 2026 GiftFinder. All rights reserved.</p>
+        <p>© 2026 GiftFinder. All rights reserved.</p>
     </footer>
 
-    <!-- JavaScript Connection -->
     <script src="js/script.js"></script>
-
 </body>
 </html>

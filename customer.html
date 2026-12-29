@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer - GiftFinder</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>GiftFinder 🎁</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="gifts.html">Explore Gifts</a>
+            <a href="vendors.html">Vendors</a>
+            <a href="portals.html" class="main-button">Actor Pages</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <div class="search-bar">
+            <input type="text" placeholder="Search for gifts...">
+            <button type="button">Search</button>
+        </div>
+    </header>
+    <main>
+        <section class="page-intro"><h2>Customer Page 🛍️</h2><p>Choose a gift and prepare a request for the vendor.</p></section>
+        <section class="dashboard-panel">
+            <h2>Find a Gift</h2>
+            <form class="demo-form">
+                <label for="occasion">Occasion</label>
+                <select id="occasion"><option>Birthday</option><option>Graduation</option><option>Anniversary</option><option>Wedding</option></select>
+                <label for="recipient">Gift recipient</label>
+                <select id="recipient"><option>Friend</option><option>Family</option><option>Mother</option><option>Father</option><option>Partner</option></select>
+                <label for="budget">Your budget</label>
+                <select id="budget"><option>Low budget</option><option>Medium budget</option><option>High budget</option></select>
+                <label for="gift-choice">Choose a gift</label>
+                <select id="gift-choice"><option>Personalized Mug</option><option>Gift Basket</option><option>Graduation Frame</option></select>
+                <label for="customer-name">Your name</label><input id="customer-name" type="text" placeholder="Enter your name">
+                <label for="customer-contact">Contact information</label><input id="customer-contact" type="text" placeholder="Phone or email">
+                <label for="delivery-address">Delivery address (if needed)</label><textarea id="delivery-address" rows="3" placeholder="Enter delivery address"></textarea>
+                <button type="button">Prepare Purchase Request</button>
+            </form>
+            <p class="demo-note">Demonstration only: this form does not send or save a real order because the project has no backend.</p>
+        </section>
+        <section class="note-section"><h2>Customer Activities</h2><ul><li>Select an occasion, recipient, and budget.</li><li>View suitable gift ideas.</li><li>Contact a vendor to arrange a purchase.</li><li>Request delivery and ask for delivery information.</li></ul></section>
+    </main>
+    <footer><p>&copy; 2026 GiftFinder. All rights reserved.</p></footer>
+</body>
+</html>
